@@ -1,0 +1,1 @@
+# First-AI-for-Children-Challenge-CVPR-2026
